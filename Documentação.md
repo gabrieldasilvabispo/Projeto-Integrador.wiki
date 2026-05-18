@@ -16,13 +16,15 @@ Neste Primeiro dia tivemos problema com o a instalação do linux server que fic
 
 ## Windows Server
 
-Tentamos mudar o nome do servidor mas Tivemos dificuldade. 
+Tentamos mudar o nome do servidor mas tivemos dificuldade. 
 
 ## Linux Server
 
 Depois das dificuldades no primeiro dia conseguimos instalar o linux e o Tomcat e MySQL.
 
 Terceiro dia (18/06/2026)
+
+
 
 
 
