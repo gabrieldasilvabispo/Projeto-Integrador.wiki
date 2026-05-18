@@ -8,7 +8,9 @@ Neste primeiro dia começamos organizando as ferramentas que vamos usar durante 
 
 Depois de criar um pendrive bootavel com Windows Server, instalamos e configuramos algumas coisas como: Instalar o AD, configurar o IP, Domínio.
 
-## Linuz Server 
+## Linux Server
+
+Neste Primeiro dia tivemos problema com o a instalação do linux server que ficava reiniciando toda hora, e não conseguimos instalar. 
 
    
  
