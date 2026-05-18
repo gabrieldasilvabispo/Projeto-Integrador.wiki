@@ -2,7 +2,7 @@
 
 ## Preparação e Organização
 
-Neste primeiro dia começamos organizando as ferramentas que vamos usar durante o projeto.Primeiro escolhendo e etiquetando os dois computadores,em seguida o roteador junto dos cabos,depois precisamos pegar um notebook para criar um pendrive bootavel com windows server.
+Neste primeiro dia começamos organizando as ferramentas que vamos usar durante o projeto. Primeiro escolhendo e etiquetando os dois computadores,em seguida o roteador junto dos cabos,depois precisamos pegar um notebook para criar um pendrive bootavel com windows server.
 
 ## Windows Server
 
@@ -11,6 +11,16 @@ Depois de criar um pendrive bootavel com Windows Server, instalamos e configuram
 ## Linux Server
 
 Neste Primeiro dia tivemos problema com o a instalação do linux server que ficava reiniciando toda hora, e não conseguimos instalar. 
+
+# Segundo dia (15/05/2026)
+
+## Windows Server
+
+Tentamos mudar o nome do servidor mas Tivemos dificuldade. 
+
+## Linux Server
+
+Depois das dificuldades no primeiro dia conseguimos instalar o linux e o Tomcat e MySQL. 
 
    
  
