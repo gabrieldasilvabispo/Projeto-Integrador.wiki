@@ -28,6 +28,8 @@ Terceiro dia (18/06/2026)
 
 Ao tentar mudar o nome do servidor não conseguimos mais fazer login 
 
+## Linux Server
+
 
 
    
