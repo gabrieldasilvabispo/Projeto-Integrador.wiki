@@ -20,7 +20,11 @@ Tentamos mudar o nome do servidor mas Tivemos dificuldade.
 
 ## Linux Server
 
-Depois das dificuldades no primeiro dia conseguimos instalar o linux e o Tomcat e MySQL. 
+Depois das dificuldades no primeiro dia conseguimos instalar o linux e o Tomcat e MySQL.
+
+Terceiro dia (18/06/2026)
+
+
 
    
  
