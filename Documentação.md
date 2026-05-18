@@ -28,7 +28,9 @@ Terceiro dia (18/06/2026)
 
 Ao tentar mudar o nome do servidor não conseguimos mais fazer login, com isso decidimos instalar o Windows Server denovo.
 
-## Linux Server
+## Cisco Packet Tracer
+
+Conclusão da planta no cisco foi concluída.
 
 
 
