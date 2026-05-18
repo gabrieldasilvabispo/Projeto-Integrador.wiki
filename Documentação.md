@@ -24,7 +24,9 @@ Depois das dificuldades no primeiro dia conseguimos instalar o linux e o Tomcat 
 
 Terceiro dia (18/06/2026)
 
+## Windows Server
 
+Ao tentar mudar o nome do servidor não conseguimos mais fazer login 
 
 
 
