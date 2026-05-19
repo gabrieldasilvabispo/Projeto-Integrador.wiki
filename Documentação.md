@@ -38,4 +38,4 @@ Conclusão da configuração e da planta no cisco foi concluída.
    
 ## Integração Windows Server e Linux Server
 
-Tivemos dificuldades em fazer o Windows Server entrega o ip para linux server, mas ao refazer os passos conseguimos. 
+Tivemos dificuldades em fazer o Windows Server entrega o ip para Linux Server, mas ao refazer os passos como: DHCP, IP, funcionou.  
