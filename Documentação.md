@@ -2,7 +2,7 @@
 
 ## Preparação e Organização
 
-Neste primeiro dia começamos organizando as ferramentas que vamos usar durante o projeto. Primeiro escolhendo e etiquetando os dois computadores,em seguida o roteador junto dos cabos,depois precisamos pegar um notebook para criar um pendrive bootavel com windows server.
+Neste primeiro dia começamos organizando os equipamentos que vamos usar durante o projeto. Primeiro escolhendo e etiquetando os dois computadores,em seguida o roteador junto dos cabos de internet, depois precisamos pegar um notebook para criar um pendrive bootavel com windows server.
 
 ## Windows Server
 
@@ -22,7 +22,7 @@ Tentamos mudar o nome do servidor mas tivemos dificuldade.
 
 Depois das dificuldades no primeiro dia conseguimos instalar o linux e o Tomcat e MySQL.
 
-Terceiro dia (18/06/2026)
+# Terceiro dia (18/06/2026)
 
 ## Windows Server
 
@@ -33,6 +33,7 @@ Ao tentar mudar o nome do servidor não conseguimos mais fazer login, com isso d
 Conclusão da configuração e da planta no cisco foi concluída.
 
 
+# Quarto dia (19/05/2026)
 
    
  
