@@ -26,11 +26,11 @@ Terceiro dia (18/06/2026)
 
 ## Windows Server
 
-Ao tentar mudar o nome do servidor não conseguimos mais fazer login, com isso decidimos instalar o Windows Server denovo.
+Ao tentar mudar o nome do servidor não conseguimos mais fazer login, com isso decidimos instalar e configurar  Windows Server denovo.
 
 ## Cisco Packet Tracer
 
-Conclusão da planta no cisco foi concluída.
+Conclusão da configuração e da planta no cisco foi concluída.
 
 
 
