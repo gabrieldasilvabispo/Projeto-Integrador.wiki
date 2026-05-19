@@ -26,7 +26,7 @@ Depois das dificuldades no primeiro dia conseguimos instalar o linux e o Tomcat 
 
 ## Windows Server
 
-Ao tentar mudar o nome do servidor não conseguimos mais fazer login, com isso decidimos instalar e configurar  Windows Server denovo.
+Ao tentar mudar o nome do servidor não conseguimos mais fazer login, com isso decidimos instalar e configurar  Windows Server denovo, instalamos e configuramos: AD(Active Directory),DNS,IP,DHCP,IIS.
 
 ## Cisco Packet Tracer
 
