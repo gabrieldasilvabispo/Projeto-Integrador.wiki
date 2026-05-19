@@ -36,4 +36,6 @@ Conclusão da configuração e da planta no cisco foi concluída.
 # Quarto dia (19/05/2026)
 
    
- 
+## Integração Windows Server e Linux Server
+
+Tivemos dificuldades em fazer o Windows Server entrega o ip para linux server, mas ao refazer os passos conseguimos. 
