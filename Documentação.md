@@ -60,6 +60,6 @@ Tentamos usar o IIS para implementar um servidor WEB, mas tivemos dificuldades, 
 
 Testamos o funcionamento dos monitores touch, que ocorreu sem problemas.
 
-Sexto Dia (21/05/2026)
+# Sexto Dia (21/05/2026)
 
 
