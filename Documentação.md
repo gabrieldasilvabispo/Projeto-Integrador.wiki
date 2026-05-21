@@ -54,11 +54,10 @@ Instalação do windows 11 em 2 notebooks
 
 ## Windows Server 
 
-Tentamos usar o IIS para implementar um servidor WEB, mas tivemos dificuldades em adicionar mais um site e fazer ele rodar. 
-
-
-
+Tentamos usar o IIS para implementar um servidor WEB, mas tivemos dificuldades, primeiro em configurar um dns para colocar um nome nele, depois ele abria mas não mostrava o conteúdo do site de dava erro. 
 
 ## Testes no Monitor Touch
 
-Testamos o funcionamento dos monnitores touch 
+Testamos o funcionamento dos monitores touch, que ocorreu sem problemas.
+
+
