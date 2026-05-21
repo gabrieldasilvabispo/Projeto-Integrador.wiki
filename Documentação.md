@@ -50,3 +50,15 @@ Testes para ver como fica os slides e ajustes
 ## Windows 
 
 Instalação do windows 11 em 2 notebooks
+
+
+## Windows Server 
+
+Tentamos usar o IIS para implementar um servidor WEB, mas tivemos dificuldades em adicionar mais um site e fazer ele rodar. 
+
+
+
+
+## Testes no Monitor Touch
+
+Testamos o funcionamento dos monnitores touch 
