@@ -1,84 +1,73 @@
-# Primeiro dia (14/05/2026)
+# Diário de Bordo – Projeto Integrador
 
-## Preparação e Organização
+## 1. Primeiro Dia (14/05/2026)
 
-Neste primeiro dia começamos organizando os equipamentos que vamos usar durante o projeto. Primeiro escolhendo e etiquetando os dois computadores,em seguida o roteador junto dos cabos de internet, depois precisamos pegar um notebook para criar um pendrive bootavel com windows server.
+### 1.1 Preparação e Organização
+Começamos o dia organizando os equipamentos que seriam usados no projeto. Primeiro, escolhemos e etiquetamos dois computadores e, logo em seguida, o roteador e os cabos de internet. Depois, pegamos um notebook para criar um pendrive bootável do Windows Server.
 
-## Windows Server
+### 1.2 Windows Server
+Depois de criar o pendrive bootável com o Windows Server, fizemos a instalação e configuramos os seguintes pontos:
+* Instalação e configuração do Active Directory (AD);
+* Configuração de IP fixo;
+* Criação do domínio.
 
-Depois de criar um pendrive bootavel com Windows Server, instalamos e configuramos: 
+### 1.3 Linux Server
+* **Problema encontrado:** Tivemos problemas com a instalação do Linux Server. O sistema ficava reiniciando o tempo todo sozinho, por isso não conseguimos concluir a instalação neste primeiro dia.
 
-- Instalação e configuração do AD(Active Directory)
+---
 
-- Configurar IP fixo
+## 2. Segundo Dia (15/05/2026)
 
-- Domínio
+### 2.1 Windows Server
+* **Problema encontrado:** Tentamos mudar o nome do servidor, mas tivemos dificuldades técnicas para aplicar a alteração.
 
-## Linux Server
+### 2.2 Linux Server
+* **Resolução:** Depois dos problemas do primeiro dia, conseguimos instalar o Linux Server com sucesso. Na sequência, instalamos e configuramos o Tomcat e o banco de dados MySQL.
 
-Neste Primeiro dia tivemos problema com o a instalação do linux server que ficava reiniciando toda hora, e não conseguimos instalar. 
+---
 
-# Segundo dia (15/05/2026)
+## 3. Terceiro Dia (18/05/2026)
 
-## Windows Server
+### 3.1 Windows Server
+* **Problema encontrado:** Ao tentar mudar o nome do servidor novamente, perdemos o acesso e não conseguimos mais fazer login no sistema.
+* **Solução:** Por conta disso, decidimos formatar e instalar o Windows Server do zero. Refizemos as seguintes configurações:
+  * Active Directory (AD);
+  * DNS;
+  * IP fixo: `192.168.0.10`;
+  * DHCP;
+  * IIS.
 
-Tentamos mudar o nome do servidor mas tivemos dificuldade. 
+### 3.2 Cisco Packet Tracer
+* **Conclusão:** Finalizamos toda a configuração e a montagem da planta de rede no simulador Cisco Packet Tracer.
 
-## Linux Server
+---
 
-Depois das dificuldades no primeiro dia conseguimos instalar o linux e o Tomcat e MySQL com sucesso.
+## 4. Quarto Dia (19/05/2026)
 
-# Terceiro dia (18/06/2026)
+### 4.1 Integração Windows Server e Linux Server
+* **Problema encontrado:** Tivemos dificuldades para fazer o Windows Server entregar o endereço IP para o Linux Server via DHCP.
+* **Tentativa de solução:** Primeiro, entramos nas configurações do roteador e desativamos o DHCP dele, mas mesmo assim o problema continuou.
+* **Resolução:** Decidimos refazer alguns passos e reconfigurar tudo do início: o DHCP, as placas de rede (NIC) e o DNS. Depois dessa revisão, o servidor começou a distribuir os IPs corretamente.
 
-## Windows Server
+### 4.2 Slides
+* **Ajustes:** Fizemos testes para ver como estava visualmente a apresentação e realizamos os ajustes necessários nos slides.
 
-Ao tentar mudar o nome do servidor não conseguimos mais fazer login, com isso decidimos instalar e configurar  Windows Server denovo, instalamos e configuramos: 
- 
-- AD (Active Directory)
+---
 
-- DNS
+## 5. Quinto Dia (20/05/2026)
 
-- IP: 192.168.0.10
+### 5.1 Windows
+* **Instalação:** Realizamos a instalação do Windows 11 em dois notebooks que serão usados no projeto.
 
-- DHCP
+### 5.2 Windows Server
+* **Problema encontrado:** Tentamos usar o IIS para subir um servidor web, mas tivemos problemas. Primeiro, foi difícil configurar o DNS para dar um nome ao site. Depois que resolvemos isso, a página até abria, mas dava erro e não mostrava o conteúdo do site.
 
-- IIS
+### 5.3 Testes no Monitor Touch
+* **Homologação:** Testamos o funcionamento dos monitores touch screen e tudo funcionou perfeitamente, sem nenhum problema.
 
-## Cisco Packet Tracer
+---
 
-Conclusão da configuração e da planta no cisco foi concluída.
+## 6. Sexto Dia (21/05/2026)
 
-
-# Quarto dia (19/05/2026)
-
-   
-## Integração Windows Server e Linux Server
-
-Tivemos dificuldades em fazer o Windows Server entrega o ip para Linux Server, para resolvar isso primeiro entramos no roteador e desativamos o DHCP dele, mas mesmo assim não funcionou,então decidimos refazer alguns passos e configurar de novo: DHCP,NIC,DNS, depois que fizemos isso ele começou e distribuir ip corretamente.
-
-
-## Slides
-
-Testes para ver como fica os slides e ajustes
-
-# Quinto Dia (20/05/2026)
-
-## Windows 
-
-Instalação do windows 11 em 2 notebooks
-
-
-## Windows Server 
-
-Tentamos usar o IIS para implementar um servidor WEB, mas tivemos dificuldades, primeiro em configurar um dns para colocar um nome nele, depois ele abria mas não mostrava o conteúdo do site que dava erro. 
-
-## Testes no Monitor Touch
-
-Testamos o funcionamento dos monitores touch, que ocorreu sem problemas.
-
-# Sexto Dia (21/05/2026)
-
-## Windows Server 
-
-Neste dia o windows server estava muito lento estão decidimos atualizar ele, processo esse que levou toda a aula. 
-
+### 6.1 Windows Server
+* **Manutenção:** O Windows Server estava operando de forma muito lenta neste dia. Para resolver isso, colocamos o sistema para atualizar. Esse processo de atualização acabou demorando bastante e ocupou o tempo de toda a aula.
