@@ -69,3 +69,6 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 
 ### 6.1 Windows Server
 * **Manutenção:** O Windows Server estava operando de forma muito lenta neste dia. Para resolver isso, colocamos o sistema para atualizar. Esse processo de atualização acabou demorando bastante e ocupou o tempo de toda a aula.
+
+# 7. Sétimo Dia (22/05/2026)
+
