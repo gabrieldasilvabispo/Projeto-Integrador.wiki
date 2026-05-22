@@ -61,7 +61,7 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 * **Problema encontrado:** Tentamos usar o IIS para subir um servidor web, mas tivemos problemas. Primeiro, foi difícil configurar o DNS para dar um nome ao site. Depois que resolvemos isso, a página até abria, mas dava erro e não mostrava o conteúdo do site.
 
 ### 5.3 Testes no Monitor Touch
-* **Homologação:** Testamos o funcionamento dos monitores touch screen e tudo funcionou perfeitamente, sem nenhum problema.
+- Testamos o funcionamento dos monitores touch screen e tudo funcionou perfeitamente, sem nenhum problema.
 
 ---
 
