@@ -1,6 +1,4 @@
-# Diário de Bordo – Projeto Integrador
-
-## 1. Primeiro Dia (14/05/2026)
+# 1. Primeiro Dia (14/05/2026)
 
 ### 1.1 Preparação e Organização
 Começamos o dia organizando os equipamentos que seriam usados no projeto. Primeiro, escolhemos e etiquetamos dois computadores e, logo em seguida, o roteador e os cabos de internet. Depois, pegamos um notebook para criar um pendrive bootável do Windows Server.
@@ -16,7 +14,7 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 
 ---
 
-## 2. Segundo Dia (15/05/2026)
+# 2. Segundo Dia (15/05/2026)
 
 ### 2.1 Windows Server
 * **Problema encontrado:** Tentamos mudar o nome do servidor, mas tivemos dificuldades técnicas para aplicar a alteração.
@@ -26,7 +24,7 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 
 ---
 
-## 3. Terceiro Dia (18/05/2026)
+# 3. Terceiro Dia (18/05/2026)
 
 ### 3.1 Windows Server
 * **Problema encontrado:** Ao tentar mudar o nome do servidor novamente, perdemos o acesso e não conseguimos mais fazer login no sistema.
@@ -42,7 +40,7 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 
 ---
 
-## 4. Quarto Dia (19/05/2026)
+# 4. Quarto Dia (19/05/2026)
 
 ### 4.1 Integração Windows Server e Linux Server
 * **Problema encontrado:** Tivemos dificuldades para fazer o Windows Server entregar o endereço IP para o Linux Server via DHCP.
@@ -54,7 +52,7 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 
 ---
 
-## 5. Quinto Dia (20/05/2026)
+# 5. Quinto Dia (20/05/2026)
 
 ### 5.1 Windows
 * **Instalação:** Realizamos a instalação do Windows 11 em dois notebooks que serão usados no projeto.
@@ -67,7 +65,7 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 
 ---
 
-## 6. Sexto Dia (21/05/2026)
+# 6. Sexto Dia (21/05/2026)
 
 ### 6.1 Windows Server
 * **Manutenção:** O Windows Server estava operando de forma muito lenta neste dia. Para resolver isso, colocamos o sistema para atualizar. Esse processo de atualização acabou demorando bastante e ocupou o tempo de toda a aula.
