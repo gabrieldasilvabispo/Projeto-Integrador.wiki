@@ -6,7 +6,7 @@ Neste primeiro dia começamos organizando os equipamentos que vamos usar durante
 
 ## Windows Server
 
-Depois de criar um pendrive bootavel com Windows Server, instalamos e configuramos algumas coisas como: 
+Depois de criar um pendrive bootavel com Windows Server, instalamos e configuramos: 
 
 - Instalação e configuração do AD(Active Directory)
 
@@ -26,7 +26,7 @@ Tentamos mudar o nome do servidor mas tivemos dificuldade.
 
 ## Linux Server
 
-Depois das dificuldades no primeiro dia conseguimos instalar o linux e o Tomcat e MySQL.
+Depois das dificuldades no primeiro dia conseguimos instalar o linux e o Tomcat e MySQL com sucesso.
 
 # Terceiro dia (18/06/2026)
 
@@ -38,7 +38,7 @@ Ao tentar mudar o nome do servidor não conseguimos mais fazer login, com isso d
 
 - DNS
 
-- IP
+- IP: 192.168.0.10
 
 - DHCP
 
@@ -54,7 +54,7 @@ Conclusão da configuração e da planta no cisco foi concluída.
    
 ## Integração Windows Server e Linux Server
 
-Tivemos dificuldades em fazer o Windows Server entrega o ip para Linux Server, mas ao refazer os passos como: DHCP, IP, funcionou.  
+Tivemos dificuldades em fazer o Windows Server entrega o ip para Linux Server, para resolvar isso primeiro entramos no roteador e desativamos o DHCP dele, mas mesmo assim não funcionou,então decidimos refazer alguns passos e configurar de novo: DHCP,NIC,DNS, depois que fizemos isso ele começou e distribuir ip corretamente.
 
 
 ## Slides
