@@ -68,4 +68,7 @@ Testamos o funcionamento dos monitores touch, que ocorreu sem problemas.
 
 # Sexto Dia (21/05/2026)
 
+# Windows Server 
+
+Neste dia o windows server estava muito lento estão decidimos atualizar ele, processo esse que levou toda a aula. 
 
