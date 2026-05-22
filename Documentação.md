@@ -6,7 +6,13 @@ Neste primeiro dia começamos organizando os equipamentos que vamos usar durante
 
 ## Windows Server
 
-Depois de criar um pendrive bootavel com Windows Server, instalamos e configuramos algumas coisas como: Instalar o AD, configurar o IP, Domínio.
+Depois de criar um pendrive bootavel com Windows Server, instalamos e configuramos algumas coisas como: 
+
+- Instalação e configuração do AD(Active Directory)
+
+- Configurar IP fixo
+
+- Domínio
 
 ## Linux Server
 
