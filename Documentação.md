@@ -70,9 +70,10 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 ### 6.1 Windows Server
 * **Manutenção:** O Windows Server estava operando de forma muito lenta neste dia. Para resolver isso, colocamos o sistema para atualizar. Esse processo de atualização acabou demorando bastante e ocupou o tempo de toda a aula.
 
+---
+
 # 7. Sétimo Dia (22/05/2026)
 
-# Windows Server
-
-Neste dia começamos criando 30 usuarios conforme foi pedido, depois colocamos esses usuarios em grupos, em seguida criamos pastas de acordo com o que foi solicitado,e atribuimos os usuarios as pastas correspondentes. Também neste conseguimos consertar os problemas do ISS(WEB Server), que ao ativar a pesquisa de diretório no gerenciador de IIS ele conseguiu ler os arquivos de dentro da pasta e abriu o site.  
-
+### 7.1 Windows Server
+* **Criação de Usuários e Permissões:** Começamos o dia criando os 30 usuários conforme solicitado. Na sequência, organizamos esses usuários em seus respectivos grupos. Depois, criamos as pastas de acordo com o que foi pedido e vinculamos os usuários às suas pastas correspondentes.
+* **Resolução do IIS:** Também neste dia, conseguimos corrigir os problemas do servidor web (IIS). O ajuste foi feito ativando a opção de "Pesquisa de Diretório" (*Directory Browsing*) dentro do gerenciador do IIS. Com isso, o servidor conseguiu ler os arquivos da pasta e abriu o site corretamente.
