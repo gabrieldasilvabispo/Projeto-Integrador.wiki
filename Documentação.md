@@ -72,3 +72,7 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 
 # 7. Sétimo Dia (22/05/2026)
 
+# Windows Server
+
+Neste dia começamos criando 30 usuarios conforme foi pedido, depois colocamos esses usuarios em grupos, em seguida criamos pastas de acordo com o que foi solicitado,e atribuimos os usuarios as pastas correspondentes. Também neste conseguimos consertar os problemas do ISS(WEB Server), que ao ativar a pesquisa de diretório no gerenciador de IIS ele conseguiu ler os arquivos de dentro da pasta e abriu o site.  
+
