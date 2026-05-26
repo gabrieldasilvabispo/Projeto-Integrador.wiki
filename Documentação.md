@@ -3,6 +3,17 @@
 ### 1.1 Preparação e Organização
 Começamos o dia organizando os equipamentos que seriam usados no projeto. Primeiro, escolhemos e etiquetamos dois computadores e, logo em seguida, o roteador e os cabos de internet. Depois, pegamos um notebook para criar um pendrive bootável do Windows Server.
 
+
+### Equipamentos Usados no Projeto
+
+* **1 Servidor Windows Server** (Controlador de Domínio, DHCP, DNS e IIS)
+* **1 Servidor Linux Debian** (Hospedando Tomcat/Java e banco de dados MySQL)
+* **3 Impressoras**
+* **2 Monitores Touch Screen**
+* **2 Notebook**
+* **1 TV de 43 polegadas**
+
+
 ### 1.2 Windows Server
 Depois de criar o pendrive bootável com o Windows Server, fizemos a instalação e configuramos os seguintes pontos:
 * Instalação e configuração do Active Directory (AD);
@@ -77,3 +88,9 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 ### 7.1 Windows Server
 * **Criação de Usuários e Permissões:** Começamos o dia criando os 30 usuários conforme solicitado. Na sequência, organizamos esses usuários em seus respectivos grupos. Depois, criamos as pastas de acordo com o que foi pedido e vinculamos os usuários às suas pastas correspondentes.
 * **Resolução do IIS:** Também neste dia, conseguimos corrigir os problemas do servidor web (IIS). O ajuste foi feito ativando a opção de "Pesquisa de Diretório" (*Directory Browsing*) dentro do gerenciador do IIS. Com isso, o servidor conseguiu ler os arquivos da pasta e abriu o site corretamente.
+
+# 8. Oitavo Dia (25/05/2026)
+
+### Windows server
+
+Hoje nós organizamos como faríamos os scripts para mapear as pastas para os usuários, depois colocamos os usuarios que criamos no dominio, em seguida adicionamos mais um site: abertura de chamado.
