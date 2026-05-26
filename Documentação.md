@@ -95,3 +95,10 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 * **Scripts e Mapeamento:** Começamos o dia organizando a estrutura de como seriam feitos os scripts para o mapeamento automático das pastas para os usuários.
 * **Inserção no Domínio:** Na sequência, realizamos o processo de colocar as estações e os usuários criados dentro do domínio.
 * **Serviço Web (IIS):** Em seguida, adicionamos e configuramos mais um site no servidor: o sistema de abertura de chamados.
+
+
+
+
+
+
+
