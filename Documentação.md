@@ -89,13 +89,15 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 * **Criação de Usuários e Permissões:** Começamos o dia criando os 30 usuários conforme solicitado. Na sequência, organizamos esses usuários em seus respectivos grupos. Depois, criamos as pastas de acordo com o que foi pedido e vinculamos os usuários às suas pastas correspondentes.
 * **Resolução do IIS:** Também neste dia, conseguimos corrigir os problemas do servidor web (IIS). O ajuste foi feito ativando a opção de "Pesquisa de Diretório" (*Directory Browsing*) dentro do gerenciador do IIS. Com isso, o servidor conseguiu ler os arquivos da pasta e abriu o site corretamente.
 
-## 8. Oitavo Dia (25/05/2026)
+# 8. Oitavo Dia (25/05/2026)
 
 ### 8.1 Windows Server
 * **Scripts e Mapeamento:** Começamos o dia organizando a estrutura de como seriam feitos os scripts para o mapeamento automático das pastas para os usuários.
 * **Inserção no Domínio:** Na sequência, realizamos o processo de colocar as estações e os usuários criados dentro do domínio.
 * **Serviço Web (IIS):** Em seguida, adicionamos e configuramos mais um site no servidor: o sistema de abertura de chamados.
 
+
+# 9. Nono Dia (26/05/2026)
 
 
 
