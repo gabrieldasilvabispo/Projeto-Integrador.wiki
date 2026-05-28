@@ -99,16 +99,17 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 ### 8.2 Linux Server
 * **Homologação:** Realizamos os testes de funcionamento e validação da aplicação hospedada no servidor Linux.
 
-
 # 9. Nono Dia (26/05/2026)
 
-### Windows Server
+### 9.1 Windows Server
+* **Automação:** Desenvolvemos e aplicamos os scripts necessários para realizar o mapeamento automático das pastas para os usuários.
 
-Scripts para mapear as pastas dos usuários
-
-
-
-
+### 9.2 Linux Server
+* **Problema encontrado:** Dedicamos o período da aula tentando configurar e fazer a impressora imprimir através do servidor Linux, mas não conseguimos concluir a configuração com sucesso.
 
 
+# 10. Décimo Dia (27/05/2026)
 
+### 10.1 Windows Server
+* **Testes de Scripts:** Realizamos os testes com os scripts de mapeamento de pastas, mas eles não funcionaram de início. Fizemos algumas alterações no código, porém as pastas continuaram sem mapear.
+* **Problema com as Impressoras:** Tentamos fixar o endereço IP das impressoras na rede, mas encontramos problemas de conectividade. Elas não apareciam no Windows Server para o gerenciamento e estavam pegando uma faixa de IP diferente da nossa rede local. No final, apenas uma das impressoras funcionou corretamente.
