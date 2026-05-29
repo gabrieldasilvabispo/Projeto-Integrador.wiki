@@ -1,18 +1,7 @@
-# 1. Primeiro Dia (14/05/2026)
+# Dia 1 (14/05/2026)
 
 ### 1.1 Preparação e Organização
 Começamos o dia organizando os equipamentos que seriam usados no projeto. Primeiro, escolhemos e etiquetamos dois computadores e, logo em seguida, o roteador e os cabos de internet. Depois, pegamos um notebook para criar um pendrive bootável do Windows Server.
-
-
-### Equipamentos Usados no Projeto
-
-* **1 Servidor Windows Server** (Controlador de Domínio, DHCP, DNS e IIS)
-* **1 Servidor Linux Debian** (Hospedando Tomcat/Java e banco de dados MySQL)
-* **3 Impressoras**
-* **2 Monitores Touch Screen**
-* **2 Notebook**
-* **1 TV de 43 polegadas**
-
 
 ### 1.2 Windows Server
 Depois de criar o pendrive bootável com o Windows Server, fizemos a instalação e configuramos os seguintes pontos:
@@ -25,7 +14,7 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 
 ---
 
-# 2. Segundo Dia (15/05/2026)
+# Dia 2 (15/05/2026)
 
 ### 2.1 Windows Server
 * **Problema encontrado:** Tentamos mudar o nome do servidor, mas tivemos dificuldades técnicas para aplicar a alteração.
@@ -35,7 +24,7 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 
 ---
 
-# 3. Terceiro Dia (18/05/2026)
+# Dia 3 (18/05/2026)
 
 ### 3.1 Windows Server
 * **Problema encontrado:** Ao tentar mudar o nome do servidor novamente, perdemos o acesso e não conseguimos mais fazer login no sistema.
@@ -51,7 +40,7 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 
 ---
 
-# 4. Quarto Dia (19/05/2026)
+# Dia 4 (19/05/2026)
 
 ### 4.1 Integração Windows Server e Linux Server
 * **Problema encontrado:** Tivemos dificuldades para fazer o Windows Server entregar o endereço IP para o Linux Server via DHCP.
@@ -63,7 +52,7 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 
 ---
 
-# 5. Quinto Dia (20/05/2026)
+# Dia 5 (20/05/2026)
 
 ### 5.1 Windows
 * **Instalação:** Realizamos a instalação do Windows 11 em dois notebooks que serão usados no projeto.
@@ -72,24 +61,26 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 * **Problema encontrado:** Tentamos usar o IIS para subir um servidor web, mas tivemos problemas. Primeiro, foi difícil configurar o DNS para dar um nome ao site. Depois que resolvemos isso, a página até abria, mas dava erro e não mostrava o conteúdo do site.
 
 ### 5.3 Testes no Monitor Touch
-- Testamos o funcionamento dos monitores touch screen e tudo funcionou perfeitamente, sem nenhum problema.
+* **Homologação:** Testamos o funcionamento dos monitores touch screen e tudo funcionou perfeitamente, sem nenhum problema.
 
 ---
 
-# 6. Sexto Dia (21/05/2026)
+# Dia 6 (21/05/2026)
 
 ### 6.1 Windows Server
 * **Manutenção:** O Windows Server estava operando de forma muito lenta neste dia. Para resolver isso, colocamos o sistema para atualizar. Esse processo de atualização acabou demorando bastante e ocupou o tempo de toda a aula.
 
 ---
 
-# 7. Sétimo Dia (22/05/2026)
+# Dia 7 (22/05/2026)
 
 ### 7.1 Windows Server
 * **Criação de Usuários e Permissões:** Começamos o dia criando os 30 usuários conforme solicitado. Na sequência, organizamos esses usuários em seus respectivos grupos. Depois, criamos as pastas de acordo com o que foi pedido e vinculamos os usuários às suas pastas correspondentes.
 * **Resolução do IIS:** Também neste dia, conseguimos corrigir os problemas do servidor web (IIS). O ajuste foi feito ativando a opção de "Pesquisa de Diretório" (*Directory Browsing*) dentro do gerenciador do IIS. Com isso, o servidor conseguiu ler os arquivos da pasta e abriu o site corretamente.
 
-# 8. Oitavo Dia (25/05/2026)
+---
+
+# Dia 8 (25/05/2026)
 
 ### 8.1 Windows Server
 * **Scripts e Mapeamento:** Começamos o dia organizando a estrutura de como seriam feitos os scripts para o mapeamento automático das pastas para os usuários.
@@ -99,7 +90,9 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 ### 8.2 Linux Server
 * **Homologação:** Realizamos os testes de funcionamento e validação da aplicação hospedada no servidor Linux.
 
-# 9. Nono Dia (26/05/2026)
+---
+
+# Dia 9 (26/05/2026)
 
 ### 9.1 Windows Server
 * **Automação:** Desenvolvemos e aplicamos os scripts necessários para realizar o mapeamento automático das pastas para os usuários.
@@ -107,9 +100,18 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 ### 9.2 Linux Server
 * **Problema encontrado:** Dedicamos o período da aula tentando configurar e fazer a impressora imprimir através do servidor Linux, mas não conseguimos concluir a configuração com sucesso.
 
+---
 
-# 10. Décimo Dia (27/05/2026)
+# Dia 10 (27/05/2026)
 
 ### 10.1 Windows Server
 * **Testes de Scripts:** Realizamos os testes com os scripts de mapeamento de pastas, mas eles não funcionaram de início. Fizemos algumas alterações no código, porém as pastas continuaram sem mapear.
 * **Problema com as Impressoras:** Tentamos fixar o endereço IP das impressoras na rede, mas encontramos problemas de conectividade. Elas não apareciam no Windows Server para o gerenciamento e estavam pegando uma faixa de IP diferente da nossa rede local. No final, apenas uma das impressoras funcionou corretamente.
+
+---
+
+# Dia 11 (28/05/2026)
+
+### 11.1 Impressora e Windows Server
+* **Diagnóstico das Impressoras:** Começamos o dia tentando resolver o problema de IP das impressoras. A primeira tentativa foi acessar as configurações físicas da impressora para ativar o DHCP, que estava desabilitado, mas o problema persistiu.
+* **Resolução:** Após uma análise detalhada, descobrimos que a impressora até recebia o IP correto via DHCP e aparecia no Windows Server, mas na hora de enviar a impressão, ela tentava usar o seu IP padrão de fábrica. Para resolver isso, fixamos manualmente no sistema o IP que o Windows Server tinha fornecido, o que solucionou o problema definitivamente.
