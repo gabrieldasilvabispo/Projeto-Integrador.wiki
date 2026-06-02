@@ -122,3 +122,10 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 * **Montagem do Cenário:** Começamos o dia focados na preparação para a apresentação. Montamos o cenário físico onde o projeto será exibido, posicionando todos os equipamentos de acordo com o planejado.
 * **Testes de Infraestrutura e Falha nas Impressoras:** Logo após a montagem, iniciamos os testes gerais para validar o funcionamento de tudo. Nesse momento, identificamos que duas impressoras funcionaram normalmente, mas uma apresentou falha. Tentamos reiniciar a rede e refazer a configuração de IP fixo nela, mas o problema persistiu.
 * **Scripts de Mapeamento:** Por fim, realizamos novas tentativas de ajuste nos scripts do Windows Server para o mapeamento automático das pastas, porém ainda sem sucesso.
+
+# Dia 13 (02/06/2026)
+
+### testes e preparação 
+
+
+Começamos dia testando arrumar as impressoras, fixando os IP nelas, isso arrumou o problema de conexão, e ela começou a pingar, depois instalamos o MySQL workbech,e testamos as telas touch para imprimir, 
