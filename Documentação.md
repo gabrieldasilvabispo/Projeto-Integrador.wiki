@@ -128,4 +128,4 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 ### testes e preparação 
 
 
-Começamos dia testando arrumar as impressoras, fixando os IP nelas, isso arrumou o problema de conexão, e ela começou a pingar, depois instalamos o MySQL workbech,e testamos as telas touch para imprimir, 
+Começamos dia testando arrumar as impressoras, fixando os IP nelas, isso arrumou o problema de conexão, e ela começou a pingar, depois instalamos o MySQL workbech,e testamos as telas touch para imprimir, enquanto isso tentávamos arrumar o mapeamento das pastas.
