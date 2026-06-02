@@ -115,3 +115,10 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 ### 11.1 Impressora e Windows Server
 * **Diagnóstico das Impressoras:** Começamos o dia tentando resolver o problema de IP das impressoras. A primeira tentativa foi acessar as configurações físicas da impressora para ativar o DHCP, que estava desabilitado, mas o problema persistiu.
 * **Resolução:** Após uma análise detalhada, descobrimos que a impressora até recebia o IP correto via DHCP e aparecia no Windows Server, mas na hora de enviar a impressão, ela tentava usar o seu IP padrão de fábrica. Para resolver isso, fixamos manualmente no sistema o IP que o Windows Server tinha fornecido, o que solucionou o problema definitivamente.
+
+# Dia 12 (01/06/2026)
+
+### 12.1 Testes e Preparação
+* **Montagem do Cenário:** Começamos o dia focados na preparação para a apresentação. Montamos o cenário físico onde o projeto será exibido, posicionando todos os equipamentos de acordo com o planejado.
+* **Testes de Infraestrutura e Falha nas Impressoras:** Logo após a montagem, iniciamos os testes gerais para validar o funcionamento de tudo. Nesse momento, identificamos que duas impressoras funcionaram normalmente, mas uma apresentou falha. Tentamos reiniciar a rede e refazer a configuração de IP fixo nela, mas o problema persistiu.
+* **Scripts de Mapeamento:** Por fim, realizamos novas tentativas de ajuste nos scripts do Windows Server para o mapeamento automático das pastas, porém ainda sem sucesso.
