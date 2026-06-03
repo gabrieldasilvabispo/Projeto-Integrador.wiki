@@ -125,7 +125,7 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 
 # Dia 13 (02/06/2026)
 
-### testes e preparação 
-
-
-Começamos dia testando arrumar as impressoras, fixando os IP nelas, isso arrumou o problema de conexão, e ela começou a pingar, depois instalamos o MySQL workbech,e testamos as telas touch para imprimir,que ocorreu tudo os conforme, enquanto isso tentávamos arrumar o mapeamento das pastas, que descobrimos que pode ser que colocamos o nome o servidor recepção com "ç", e ele não reconhecia, para contornar isso colocamos no script para ele abri o site da recepção que a outra turma fez e ele conseguiu.
+### 13.1 Testes e Preparação
+* **Resolução das Impressoras:** Começamos o dia focados em resolver o problema da impressora que havia falhado. Fixamos os IPs diretamente nelas, o que corrigiu a falha de conexão e restabeleceu o teste de ping.
+* **Instalação e Validação de Telas:** Na sequência, instalamos o MySQL Workbench e realizamos os testes de impressão através das telas touch screen. Todo esse processo funcionou conforme o esperado.
+* **Diagnóstico dos Scripts e Solução Alternativa:** Enquanto isso, continuamos tentando corrigir o mapeamento automático das pastas no Windows Server. Descobrimos que o problema provavelmente foi causado pelo uso do caractere especial "ç" no nome do servidor ("recepção"), o que impedia o reconhecimento pelo sistema. Como solução alternativa para a apresentação, alteramos o script para que ele abra diretamente o site da recepção desenvolvido pela outra turma, o que funcionou com sucesso.
