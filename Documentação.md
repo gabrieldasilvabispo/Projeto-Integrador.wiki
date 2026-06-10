@@ -148,7 +148,7 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 | :--- | :--- | :--- |
 | **Windows Server** | `192.168.0.10` | Estático (Fixo) |
 | **Linux Debian Server** | `192.168.0.108` | Estático (Fixo) |
-| **Impressora 1** | `192.168.0.8` | Estático (Fixo) |
+| **Impressora 1** | `192.168.0.4` | Estático (Fixo) |
 | **Impressora 2** | `192.168.0.2` | Estático (Fixo) |
 | **Impressora 3** | `192.168.0.5` | Estático (Fixo) |
 | **Notebook Cliente 1** | Dinâmico | DHCP (Windows Server) |
