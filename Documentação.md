@@ -129,3 +129,10 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 * **Resolução das Impressoras:** Começamos o dia focados em resolver o problema da impressora que havia falhado. Fixamos os IPs diretamente nelas, o que corrigiu a falha de conexão e restabeleceu o teste de ping.
 * **Instalação e Validação de Telas:** Na sequência, instalamos o MySQL Workbench e realizamos os testes de impressão através das telas touch screen. Todo esse processo funcionou conforme o esperado.
 * **Diagnóstico dos Scripts e Solução Alternativa:** Enquanto isso, continuamos tentando corrigir o mapeamento automático das pastas no Windows Server. Descobrimos que o problema provavelmente foi causado pelo uso do caractere especial "ç" no nome do servidor ("recepção"), o que impedia o reconhecimento pelo sistema. Como solução alternativa para a apresentação, alteramos o script para que ele abra diretamente o site da recepção desenvolvido pela outra turma, o que funcionou com sucesso.
+
+# Dia 14 (08/06/2026)
+
+### 14.1 Preparativos Finais
+* **Montagem e Testes Finais:** Faltando apenas um dia para a apresentação oficial, realizamos os últimos testes de validação e finalizamos a montagem física da estrutura no local do evento.
+* **Problema Encontrado:** Durante as verificações, identificamos um pequeno problema na impressão dos ingressos/crachás: quando um visitante realizava o cadastro e mandava imprimir, o sistema emitia o papel, mas não mostrava a informação impressa de que ele era um "visitante".
+* **Status Geral:** Com exceção desse detalhe na impressão, toda a infraestrutura de rede, servidores e equipamentos funcionou perfeitamente.
