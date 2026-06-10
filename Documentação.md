@@ -136,3 +136,8 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 * **Montagem e Testes Finais:** Faltando apenas um dia para a apresentação oficial, realizamos os últimos testes de validação e finalizamos a montagem física da estrutura no local do evento.
 * **Problema Encontrado:** Durante as verificações, identificamos um pequeno problema na impressão dos ingressos/crachás: quando um visitante realizava o cadastro e mandava imprimir, o sistema emitia o papel, mas não mostrava a informação impressa de que ele era um "visitante".
 * **Status Geral:** Com exceção desse detalhe na impressão, toda a infraestrutura de rede, servidores e equipamentos funcionou perfeitamente.
+
+# Dia 15 (09/06/2026)
+
+### 15.1 Apresentação
+* **Conclusão do Projeto:** Depois de todo o esforço, dedicação e trabalho em equipe ao longo das semanas, realizamos a apresentação oficial do Projeto Integrador. Toda a infraestrutura e a simulação do evento rodaram perfeitamente, e a apresentação ocorreu com sucesso, sem nenhum tipo de problema ou imprevisto técnico.
