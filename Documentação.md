@@ -141,3 +141,15 @@ Depois de criar o pendrive bootável com o Windows Server, fizemos a instalaçã
 
 ### 15.1 Apresentação
 * **Conclusão do Projeto:** Depois de todo o esforço, dedicação e trabalho em equipe ao longo das semanas, realizamos a apresentação oficial do Projeto Integrador. Toda a infraestrutura e a simulação do evento rodaram perfeitamente, e a apresentação ocorreu com sucesso, sem nenhum tipo de problema ou imprevisto técnico.
+
+### Tabela de Endereçamento IP da Rede
+
+| Equipamento / Ativo | Endereço IP | Tipo de Atribuição |
+| :--- | :--- | :--- |
+| **Windows Server** | `192.168.0.10` | Estático (Fixo) |
+| **Linux Debian Server** | `192.168.0.108` | Estático (Fixo) |
+| **Impressora 1** | `192.168.0.8` | Estático (Fixo) |
+| **Impressora 2** | `192.168.0.2` | Estático (Fixo) |
+| **Impressora 3** | `192.168.0.5` | Estático (Fixo) |
+| **Notebook Cliente 1** | Dinâmico | DHCP (Windows Server) |
+| **Notebook Cliente 2** | Dinâmico | DHCP (Windows Server) |
